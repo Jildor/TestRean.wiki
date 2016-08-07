@@ -1,3 +1,3 @@
 WIKI WOWREAN
 
-GUIAS...etc....
+[[Pagina1|Pagina-1]]
