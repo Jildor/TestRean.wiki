@@ -2,6 +2,6 @@
 SELECT * FROM creature_template WHERE `entry`=10;
 ```
 ***
-```c++
+```asd
 SELECT * FROM creature_template WHERE `entry`=10;
 ```
